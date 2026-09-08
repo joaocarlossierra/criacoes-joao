@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sistema Solar Falante 2D</title>
+  <title>Sistema Solar Falante 2D — clique num planeta e ele fala</title>
   <style>
     * { box-sizing: border-box; }
     :root {
@@ -191,6 +191,94 @@
       .tips span { text-align: center; }
     }
   </style>
+    <!-- seo:inicio — SEO desta página: título, redes sociais e dados estruturados -->
+    <meta name="description" content="Sistema solar interativo em 2D: clique em qualquer planeta e ele fala o nome e os dados dele em voz alta. Funciona direto no navegador.">
+    <meta name="keywords" content="experimentos, projetos, protótipos, programação">
+    <meta name="author" content="João Carlos Sierra">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#e08c1a">
+    <link rel="canonical" href="https://criacoes.minedojoao.com.br/sistema-solar-falante.html">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="text/plain" href="https://criacoes.minedojoao.com.br/llms.txt" title="Conteúdo em Markdown para LLMs">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Criações">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Sistema Solar Falante 2D — clique num planeta e ele fala">
+    <meta property="og:description" content="Sistema solar interativo em 2D: clique em qualquer planeta e ele fala o nome e os dados dele em voz alta. Funciona direto no navegador.">
+    <meta property="og:url" content="https://criacoes.minedojoao.com.br/sistema-solar-falante.html">
+    <meta property="og:image" content="https://criacoes.minedojoao.com.br/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Criações — Experimentos, protótipos e páginas interativas.">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sistema Solar Falante 2D — clique num planeta e ele fala">
+    <meta name="twitter:description" content="Sistema solar interativo em 2D: clique em qualquer planeta e ele fala o nome e os dados dele em voz alta. Funciona direto no navegador.">
+    <meta name="twitter:image" content="https://criacoes.minedojoao.com.br/og-image.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://minedojoao.com.br/#joao",
+      "name": "João Carlos Sierra",
+      "alternateName": "Carlinhos",
+      "url": "https://minedojoao.com.br/",
+      "sameAs": [
+        "https://github.com/joaocarlossierra",
+        "https://minedojoao.com.br/",
+        "https://quiz.minedojoao.com.br/",
+        "https://skybox.minedojoao.com.br/",
+        "https://arg.minedojoao.com.br/",
+        "https://roblox.minedojoao.com.br/",
+        "https://criacoes.minedojoao.com.br/",
+        "https://solar.minedojoao.com.br/",
+        "https://carlinhos.minedojoao.com.br/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://criacoes.minedojoao.com.br/#website",
+      "url": "https://criacoes.minedojoao.com.br/",
+      "name": "Criações",
+      "description": "Coleção de experimentos e projetos soltos do João Carlos Sierra: páginas interativas, protótipos e testes feitos para aprender programação.",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@id": "https://minedojoao.com.br/#joao"
+      },
+      "publisher": {
+        "@id": "https://minedojoao.com.br/#joao"
+      },
+      "keywords": "experimentos, projetos, protótipos, programação"
+    },
+    {
+      "@type": "VideoGame",
+      "@id": "https://criacoes.minedojoao.com.br/sistema-solar-falante.html#page",
+      "url": "https://criacoes.minedojoao.com.br/sistema-solar-falante.html",
+      "name": "Sistema Solar Falante 2D — clique num planeta e ele fala",
+      "description": "Sistema solar interativo em 2D: clique em qualquer planeta e ele fala o nome e os dados dele em voz alta. Funciona direto no navegador.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://criacoes.minedojoao.com.br/#website"
+      },
+      "author": {
+        "@id": "https://minedojoao.com.br/#joao"
+      },
+      "applicationCategory": "Game",
+      "operatingSystem": "Navegador web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      }
+    }
+  ]
+}
+    </script>
+    <!-- seo:fim -->
 </head>
 <body>
   <main>
@@ -705,5 +793,125 @@
     draw();
     updateShip();
   </script>
+<!-- rede:inicio — links para os outros sites do João -->
+<style>
+  .mdj-rede{--mdj-bg:#12151b;--mdj-card:#1c212b;--mdj-card-h:#252c39;--mdj-txt:#e8ecf3;--mdj-dim:#a3adbf;--mdj-line:#2e3644;
+    background:var(--mdj-bg);color:var(--mdj-txt);margin:3rem 0 0;padding:2.5rem 1.25rem 2rem;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;box-sizing:border-box}
+  .mdj-rede *,.mdj-rede *::before,.mdj-rede *::after{box-sizing:inherit}
+  .mdj-wrap{max-width:72rem;margin:0 auto}
+  .mdj-titulo{margin:0 0 .35rem;font-size:1.2rem;font-weight:700;color:var(--mdj-txt);letter-spacing:-.01em}
+  .mdj-sub{margin:0 0 1.5rem;font-size:.9rem;color:var(--mdj-dim);max-width:46rem}
+  .mdj-rede h2.mdj-titulo,.mdj-modal-box h2{border:0;padding:0;text-transform:none}
+  .mdj-grid{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+  .mdj-grid > .mdj-item{display:block;margin:0;padding:0;list-style:none;gap:0;align-items:stretch;color:inherit;font-size:1rem}
+  .mdj-grid > .mdj-item::before,.mdj-grid > .mdj-item::marker{content:none}
+  .mdj-card{display:flex;gap:.75rem;align-items:flex-start;height:100%;padding:.85rem .95rem;
+    background:var(--mdj-card);border:1px solid var(--mdj-line);border-radius:.7rem;
+    text-decoration:none;color:inherit;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+  a.mdj-card:hover,a.mdj-card:focus-visible{background:var(--mdj-card-h);border-color:#3d4757;transform:translateY(-2px)}
+  a.mdj-card:focus-visible{outline:2px solid #6ea8ff;outline-offset:2px}
+  .mdj-item--atual .mdj-card{opacity:.72;border-style:dashed}
+  .mdj-emoji{font-size:1.5rem;line-height:1.2;flex:0 0 auto}
+  .mdj-txt{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+  .mdj-nome{font-size:.95rem;font-weight:650;color:var(--mdj-txt)}
+  .mdj-aqui{display:inline-block;margin-left:.35rem;padding:.1rem .4rem;border-radius:1rem;
+    background:#2f3a4d;color:#9fb6d6;font-size:.65rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;vertical-align:middle}
+  .mdj-desc{font-size:.82rem;color:var(--mdj-dim)}
+  .mdj-pe{margin:1.75rem 0 0;padding-top:1rem;border-top:1px solid var(--mdj-line);
+    font-size:.82rem;color:var(--mdj-dim);display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
+  .mdj-pe a{color:#8fb8f0}
+  @media (max-width:30rem){
+    .mdj-rede{padding:2rem 1rem 1.5rem}
+    .mdj-grid{grid-template-columns:1fr}
+    .mdj-titulo{font-size:1.05rem}
+  }
+  @media (prefers-reduced-motion:reduce){.mdj-card{transition:none}a.mdj-card:hover{transform:none}}
+</style>
+<nav class="mdj-rede" aria-labelledby="mdj-titulo">
+  <div class="mdj-wrap">
+    <h2 class="mdj-titulo" id="mdj-titulo">Todos os sites do João</h2>
+    <p class="mdj-sub">Oito projetos feitos por João Carlos Sierra — jogos, guias e experimentos. Clique para visitar qualquer um.</p>
+    <ul class="mdj-grid">
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">⛏️</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Mine do João</strong>
+              <span class="mdj-desc">Guia de Minecraft: blocos, biomas, criaturas e estratégias.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://quiz.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">🎮</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Quiz Minecraft</strong>
+              <span class="mdj-desc">Quiz interativo sobre blocos, mobs, itens e mecânicas.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://skybox.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">🚀</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Skybox Escape</strong>
+              <span class="mdj-desc">Acelere e atravesse 12 camadas até o limite real.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://arg.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">👁️</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Skybox ARG</strong>
+              <span class="mdj-desc">16 camadas, efeitos visuais e distâncias crescentes.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://roblox.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">🟥</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Universo Roblox</strong>
+              <span class="mdj-desc">História, jogos populares, comunidade e recursos.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item mdj-item--atual">
+          <span class="mdj-card" aria-current="page">
+            <span class="mdj-emoji" aria-hidden="true">🎨</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Criações <span class="mdj-aqui">você está aqui</span></strong>
+              <span class="mdj-desc">Experimentos, protótipos e páginas interativas.</span>
+            </span>
+          </span>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://solar.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">🪐</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Simulador do Sistema Solar</strong>
+              <span class="mdj-desc">Percorra os planetas e veja dados de cada um.</span>
+            </span>
+          </a>
+        </li>
+        <li class="mdj-item">
+          <a class="mdj-card" href="https://carlinhos.minedojoao.com.br/">
+            <span class="mdj-emoji" aria-hidden="true">🧑‍💻</span>
+            <span class="mdj-txt">
+              <strong class="mdj-nome">Projetos do Carlinhos</strong>
+              <span class="mdj-desc">Primeiro Next.js: planetas, países, vento e mais.</span>
+            </span>
+          </a>
+        </li>
+    </ul>
+    <p class="mdj-pe">
+      <span>Feito por <a href="https://minedojoao.com.br/">João Carlos Sierra</a></span>
+      <span><a href="https://github.com/joaocarlossierra" rel="noopener">Código no GitHub</a></span>
+    </p>
+  </div>
+</nav>
+<!-- rede:fim -->
 </body>
 </html>

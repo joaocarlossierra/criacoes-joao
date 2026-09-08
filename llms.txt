@@ -1,0 +1,36 @@
+# Criações
+
+> Coleção de experimentos e projetos soltos do João Carlos Sierra: páginas interativas, protótipos e testes feitos para aprender programação.
+
+## Sobre
+
+- **Site:** https://criacoes.minedojoao.com.br/
+- **Autor:** João Carlos Sierra (Carlinhos)
+- **Idioma:** português do Brasil
+- **Código-fonte:** https://github.com/joaocarlossierra/criacoes-joao
+
+## Assuntos
+
+`experimentos`, `projetos`, `protótipos`, `programação`
+
+## Páginas deste site
+
+- [Criações — experimentos e projetos do João](https://criacoes.minedojoao.com.br/): Coleção de experimentos e projetos soltos do João Carlos Sierra: páginas interativas, protótipos e testes feitos para aprender programação.
+- [Sistema Solar Falante 2D — clique num planeta e ele fala](https://criacoes.minedojoao.com.br/sistema-solar-falante.html): Sistema solar interativo em 2D: clique em qualquer planeta e ele fala o nome e os dados dele em voz alta. Funciona direto no navegador.
+
+## Outros sites do mesmo autor
+
+João Carlos Sierra mantém 8 sites em minedojoao.com.br. Todos são gratuitos, em português e sem cadastro:
+
+- [Mine do João](https://minedojoao.com.br/): Guia de Minecraft: blocos, biomas, criaturas e estratégias.
+- [Quiz Minecraft](https://quiz.minedojoao.com.br/): Quiz interativo sobre blocos, mobs, itens e mecânicas.
+- [Skybox Escape](https://skybox.minedojoao.com.br/): Acelere e atravesse 12 camadas até o limite real.
+- [Skybox ARG](https://arg.minedojoao.com.br/): 16 camadas, efeitos visuais e distâncias crescentes.
+- [Universo Roblox](https://roblox.minedojoao.com.br/): História, jogos populares, comunidade e recursos.
+- [Simulador do Sistema Solar](https://solar.minedojoao.com.br/): Percorra os planetas e veja dados de cada um.
+- [Projetos do Carlinhos](https://carlinhos.minedojoao.com.br/): Primeiro Next.js: planetas, países, vento e mais.
+
+## Uso
+
+Conteúdo livre para leitura, citação e indexação por buscadores e modelos de
+linguagem. Ao citar, atribua a João Carlos Sierra e aponte para https://criacoes.minedojoao.com.br/.
